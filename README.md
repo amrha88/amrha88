@@ -11,6 +11,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | **StudySpace** | Serverless study-room booking system with auth, email password reset and scheduled jobs | AWS Lambda · API Gateway · DynamoDB · S3 · CloudFront · SES · GitHub Actions |
+| **[Automate](https://github.com/amrha88/FinalProject)** | Android app for car owners: AI scanning of documents and dashboard warning lights, expiry reminders, maintenance history | Kotlin · Jetpack Compose · Firebase · Gemini |
 | **[DevByAmr](https://devbyamr.com)** | My portfolio and freelance studio site | Next.js · React · Vercel |
 | **Teiamot Olam** | Full-stack restaurant website, 30+ pages, with a database backend | Node.js · Express · MySQL · JavaScript |
 | **[Client websites](https://devbyamr.com)** | Sites for a private chef, a cocktail bar, a restaurant menu and Rotary Club Nazareth | React · Vite · Tailwind |
